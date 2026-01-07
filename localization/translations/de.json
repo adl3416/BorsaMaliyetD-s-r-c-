@@ -1,0 +1,42 @@
+{
+  "appName": "Aktienkosten Senkung",
+  "appSubtitle": "Aktienkaufrechner",
+  "labels": {
+    "itemName": "Artikelname",
+    "currentQuantity": "Aktuelle Aktienmenge",
+    "currentPrice": "Aktueller Durchschnittspreis",
+    "newPrice": "Neuer Kaufpreis",
+    "targetPrice": "Zieldurchschnittspreis"
+  },
+  "placeholders": {
+    "itemName": "z.B. Apple, Tesla, BTC",
+    "currentQuantity": "Menge eingeben",
+    "currentPrice": "Preis eingeben",
+    "newPrice": "Preis eingeben",
+    "targetPrice": "Preis eingeben"
+  },
+  "buttons": {
+    "calculate": "Berechnen",
+    "clear": "Löschen"
+  },
+  "results": {
+    "requiredQuantity": "Erforderliche Aktienmenge",
+    "title": "Ergebnis"
+  },
+  "errors": {
+    "allPositive": "Alle Werte müssen positive Zahlen sein",
+    "divisionByZero": "Neuer Preis darf nicht gleich Zielpreis sein",
+    "emptyFields": "Bitte füllen Sie alle Felder aus"
+  },
+  "disclaimer": "Diese Anwendung bietet keine Anlageberatung.",
+  "settings": {
+    "title": "Einstellungen",
+    "theme": "Design",
+    "lightMode": "Helles Design",
+    "darkMode": "Dunkles Design",
+    "systemMode": "Systemstandard",
+    "language": "Sprache",
+    "info": "Informationen",
+    "currentTheme": "Aktuelles Design"
+  }
+}

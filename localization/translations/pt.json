@@ -1,0 +1,42 @@
+{
+  "appName": "Redução de Custo de Ações",
+  "appSubtitle": "Calculadora de Compra de Ações",
+  "labels": {
+    "itemName": "Nome do Ativo",
+    "currentQuantity": "Quantidade Atual de Ações",
+    "currentPrice": "Preço Médio Atual",
+    "newPrice": "Novo Preço de Compra",
+    "targetPrice": "Preço Médio Alvo"
+  },
+  "placeholders": {
+    "itemName": "ex: Apple, Tesla, BTC",
+    "currentQuantity": "Digite a quantidade",
+    "currentPrice": "Digite o preço",
+    "newPrice": "Digite o preço",
+    "targetPrice": "Digite o preço"
+  },
+  "buttons": {
+    "calculate": "Calcular",
+    "clear": "Limpar"
+  },
+  "results": {
+    "requiredQuantity": "Quantidade de Ações Necessária",
+    "title": "Resultado"
+  },
+  "errors": {
+    "allPositive": "Todos os valores devem ser números positivos",
+    "divisionByZero": "O novo preço não pode ser igual ao preço alvo",
+    "emptyFields": "Por favor, preencha todos os campos"
+  },
+  "disclaimer": "Este aplicativo não fornece aconselhamento de investimento.",
+  "settings": {
+    "title": "Configurações",
+    "theme": "Tema",
+    "lightMode": "Modo Claro",
+    "darkMode": "Modo Escuro",
+    "systemMode": "Padrão do Sistema",
+    "language": "Idioma",
+    "info": "Informações",
+    "currentTheme": "Tema Atual"
+  }
+}

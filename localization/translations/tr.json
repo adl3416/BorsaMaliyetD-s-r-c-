@@ -1,0 +1,42 @@
+{
+  "appName": "Borsa Maliyet Düşürme",
+  "appSubtitle": "Hisse Alım Hesaplayıcı",
+  "labels": {
+    "itemName": "Ürün Adı",
+    "currentQuantity": "Mevcut Hisse Miktarı",
+    "currentPrice": "Mevcut Ortalama Fiyat",
+    "newPrice": "Yeni Alım Fiyatı",
+    "targetPrice": "Hedef Ortalama Fiyat"
+  },
+  "placeholders": {
+    "itemName": "örn: Apple, Tesla, BTC",
+    "currentQuantity": "Adet girin",
+    "currentPrice": "Fiyat girin",
+    "newPrice": "Fiyat girin",
+    "targetPrice": "Fiyat girin"
+  },
+  "buttons": {
+    "calculate": "Hesapla",
+    "clear": "Temizle"
+  },
+  "results": {
+    "requiredQuantity": "Gerekli Hisse Miktarı",
+    "title": "Sonuç"
+  },
+  "errors": {
+    "allPositive": "Tüm değerler pozitif sayı olmalıdır",
+    "divisionByZero": "Yeni fiyat hedef fiyata eşit olamaz",
+    "emptyFields": "Lütfen tüm alanları doldurunuz"
+  },
+  "disclaimer": "Bu uygulama yatırım tavsiyesi vermez.",
+  "settings": {
+    "title": "Ayarlar",
+    "theme": "Tema",
+    "lightMode": "Açık Mod",
+    "darkMode": "Koyu Mod",
+    "systemMode": "Sistem Varsayılanı",
+    "language": "Dil",
+    "info": "Bilgiler",
+    "currentTheme": "Aktif Tema"
+  }
+}

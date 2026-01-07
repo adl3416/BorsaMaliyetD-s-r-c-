@@ -1,0 +1,42 @@
+{
+  "appName": "Average Price Optimizer",
+  "appSubtitle": "Share Purchase Calculator",
+  "labels": {
+    "itemName": "Item Name",
+    "currentQuantity": "Current Share Quantity",
+    "currentPrice": "Current Average Price",
+    "newPrice": "New Purchase Price",
+    "targetPrice": "Target Average Price"
+  },
+  "placeholders": {
+    "itemName": "e.g., Apple, Tesla, BTC",
+    "currentQuantity": "Enter quantity",
+    "currentPrice": "Enter price",
+    "newPrice": "Enter price",
+    "targetPrice": "Enter price"
+  },
+  "buttons": {
+    "calculate": "Calculate",
+    "clear": "Clear"
+  },
+  "results": {
+    "requiredQuantity": "Required Share Quantity",
+    "title": "Result"
+  },
+  "errors": {
+    "allPositive": "All values must be positive numbers",
+    "divisionByZero": "New price cannot be equal to target price",
+    "emptyFields": "Please fill all fields"
+  },
+  "disclaimer": "This application does not provide investment advice.",
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "systemMode": "System Default",
+    "language": "Language",
+    "info": "Information",
+    "currentTheme": "Current Theme"
+  }
+}

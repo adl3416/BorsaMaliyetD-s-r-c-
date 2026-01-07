@@ -1,50 +1,130 @@
-# Welcome to your Expo app 👋
+# BOS React Native Mobil App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Expo framework kullanan modern bir React Native uygulaması. TypeScript desteği, React Router, ve Expo araçlarıyla tam yüklü.
 
-## Get started
+## Hızlı Başlangıç
 
-1. Install dependencies
+### Sistemde Node.js yüklü olması gerekir
+```bash
+node --version  # v22.13.0 veya daha yeni
+```
 
-   ```bash
-   npm install
-   ```
+### 1. Projeyi Çalıştırma
 
-2. Start the app
+```bash
+npm start
+```
 
-   ```bash
-   npx expo start
-   ```
+Bu komut Expo Metro Bundler'ı başlatır. Ardından şu seçeneklerden birini kullanabilirsiniz:
 
-In the output, you'll find options to open the app in a
+- **Web**: Tarayıcıda çalıştırmak için `w` tuşuna basın (otomatik: http://localhost:8081)
+- **Android**: Android emülatöründe çalıştırmak için `a` tuşuna basın
+- **iOS**: iOS simulator'da çalıştırmak için `i` tuşuna basın (macOS gerekli)
+- **Expo Go**: QR kod taratarak Expo Go uygulamasında deneme yapın
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 2. Kod Yazma
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+`app/` dizini içindeki dosyaları düzenleyin. Proje [file-based routing](https://docs.expo.dev/router/introduction) kullanmaktadır.
 
-## Get a fresh project
+```
+app/
+├── _layout.tsx        # Ana layout ve navigasyon
+├── (tabs)/            # Tab navigasyonu
+│   ├── _layout.tsx
+│   ├── index.tsx
+│   └── explore.tsx
+└── modal.tsx          # Modal ekran
+```
 
-When you're ready, run:
+### 3. Projeyi Temizleme
 
 ```bash
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Bu komut örnek kodu yedekler ve temiz bir proje oluşturur.
 
-## Learn more
+## Proje Yapısı
 
-To learn more about developing your project with Expo, look at the following resources:
+```
+bosreacnative/
+├── app/               # Uygulama ekranları (file-based routing)
+├── components/        # Yeniden kullanılabilir bileşenler
+├── constants/         # Sabit değerler
+├── hooks/             # Custom React hooks
+├── assets/            # Görseller, fontlar
+├── package.json       # Bağımlılıklar
+├── tsconfig.json      # TypeScript konfigürasyonu
+├── app.json           # Expo konfigürasyonu
+└── README.md          # Bu dosya
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Gerekli Bağımlılıklar
 
-## Join the community
+- **React 19.1.0**: UI framework
+- **React Native**: Mobil framework
+- **Expo 54.0.30**: Native geliştirme araçları
+- **Expo Router 6.0**: Dosya tabanlı yönlendirme
+- **TypeScript**: Tip güvenliği
 
-Join our community of developers creating universal apps.
+## Geliştirme Araçları
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **expo-router**: Sayfa navigasyonu
+- **@react-navigation**: Navigasyon bileşenleri
+- **expo-constants**: Konfigürasyon yönetimi
+- **expo-font**: Özel fontlar
+- **expo-image**: Optimized görüntü yükleme
+- **expo-vector-icons**: Icon setleri
+
+## Faydalı Komutlar
+
+```bash
+# Projeyi başlat
+npm start
+
+# Web tarayıcıda açılabilir durumda başlat
+npm run web
+
+# Android emülatöründe çalıştır
+npm run android
+
+# iOS simulator'da çalıştır (macOS)
+npm run ios
+
+# ESLint kontrolü
+npm run lint
+
+# Projeyi sıfırla
+npm run reset-project
+```
+
+## Debugging
+
+### VS Code ile
+F5 tuşuna basın veya React Native Tools extension kullanın.
+
+### Expo DevTools
+`http://localhost:8081` adresine bir tarayıcı sekmesi açın ve DevTools seçeneklerini kullanın.
+
+### React DevTools
+```bash
+npm install -g react-devtools
+react-devtools
+```
+
+## Kaynaklar
+
+- [Expo Belgeleri](https://docs.expo.dev/)
+- [React Native Belgeleri](https://reactnative.dev/)
+- [Expo Router Öğretici](https://docs.expo.dev/router/introduction/)
+- [TypeScript + React Rehberi](https://www.typescriptlang.org/docs/handbook/react.html)
+
+## Topluluk
+
+- [Expo Discord](https://chat.expo.dev)
+- [React Native Community](https://reactnative.dev/community/overview)
+- [GitHub Issues](https://github.com/expo/expo/issues)
+
+---
+
+**Hazırlık Tarihi**: Ocak 2026

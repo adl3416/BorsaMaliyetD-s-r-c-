@@ -1,0 +1,42 @@
+{
+  "appName": "خفض متوسط تكلفة الأسهم",
+  "appSubtitle": "حاسبة شراء الأسهم",
+  "labels": {
+    "itemName": "اسم الأصل",
+    "currentQuantity": "عدد الأسهم الحالي",
+    "currentPrice": "متوسط السعر الحالي",
+    "newPrice": "سعر الشراء الجديد",
+    "targetPrice": "متوسط السعر المستهدف"
+  },
+  "placeholders": {
+    "itemName": "مثل: Apple، Tesla، BTC",
+    "currentQuantity": "أدخل الكمية",
+    "currentPrice": "أدخل السعر",
+    "newPrice": "أدخل السعر",
+    "targetPrice": "أدخل السعر"
+  },
+  "buttons": {
+    "calculate": "حساب",
+    "clear": "مسح"
+  },
+  "results": {
+    "requiredQuantity": "عدد الأسهم المطلوب",
+    "title": "النتيجة"
+  },
+  "errors": {
+    "allPositive": "جميع القيم يجب أن تكون أرقام موجبة",
+    "divisionByZero": "سعر الشراء الجديد لا يمكن أن يساوي السعر المستهدف",
+    "emptyFields": "يرجى ملء جميع الحقول"
+  },
+  "disclaimer": "هذا التطبيق لا يقدم نصائح استثمارية.",
+  "settings": {
+    "title": "الإعدادات",
+    "theme": "المظهر",
+    "lightMode": "المظهر الفاتح",
+    "darkMode": "المظهر الداكن",
+    "systemMode": "الافتراضي للنظام",
+    "language": "اللغة",
+    "info": "المعلومات",
+    "currentTheme": "المظهر الحالي"
+  }
+}
